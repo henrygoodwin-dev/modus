@@ -1,0 +1,4 @@
+targets: ["*"]
+root: true
+description: "Sample rule for testing"
+globs: ["*.go"]
